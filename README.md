@@ -123,13 +123,7 @@ studionest/
 
 ---
 
-## 🔐 Admin Credentials
 
-| Username | Password |
-|----------|----------|
-| `admin` | `StudioNest@2024` |
-
-Change these in `backend/.env` and re-run the seed.
 
 ---
 
