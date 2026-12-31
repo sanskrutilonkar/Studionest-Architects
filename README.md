@@ -4,7 +4,7 @@ A production-grade, full-stack architectural firm website with admin panel, buil
 
 ---
 
-## 🏛 Features
+## Features
 
 ### Public Website
 - **Homepage** — Hero, featured projects grid, about section, blog preview, contact CTA
@@ -16,16 +16,16 @@ A production-grade, full-stack architectural firm website with admin panel, buil
 - **Contact Page** — Fully functional contact form
 
 ### Admin Panel (`/admin`)
-- 🔐 **Secure login** with bcrypt password hashing + session authentication
-- 📊 **Dashboard** — Stats overview, quick links, recent content tables
-- 🏗 **Projects CRUD** — Create, Read, Update, Delete all projects
-- ✍️ **Blog CRUD** — Full post management with publish/draft toggle
-- 🖼 **Image URL preview** — Live preview when entering image URLs
-- ⚡ **One-click publish/unpublish** — AJAX toggle without page reload
+-  **Secure login** with bcrypt password hashing + session authentication
+-  **Dashboard** — Stats overview, quick links, recent content tables
+-  **Projects CRUD** — Create, Read, Update, Delete all projects
+-  **Blog CRUD** — Full post management with publish/draft toggle
+-  **Image URL preview** — Live preview when entering image URLs
+-  **One-click publish/unpublish** — AJAX toggle without page reload
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 18+
@@ -70,7 +70,7 @@ npm start
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 studionest/
@@ -127,7 +127,7 @@ studionest/
 
 ---
 
-## 🗄 Data Models
+## Data Models
 
 ### Project
 | Field | Type | Description |
@@ -163,7 +163,7 @@ studionest/
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -177,7 +177,7 @@ studionest/
 
 ---
 
-## 🌐 Deployment
+## Deployment
 
 ### MongoDB Atlas (Cloud)
 1. Create cluster at [mongodb.com/atlas](https://mongodb.com/atlas)
@@ -194,6 +194,6 @@ PORT=5000
 
 ---
 
-## 📝 License
+## License
 
 © 2024 StudioNest Architects. All rights reserved.
